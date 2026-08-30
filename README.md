@@ -1,3 +1,5 @@
+
+
 Callback for [jQuery-ujs](https://github.com/rails/jquery-ujs)
 ========================================
 
@@ -13,7 +15,7 @@ If you don't use HTML5, adding "data" attributes to your HTML4 or XHTML pages mi
 Installation using Bower
 ------------
 
-Run `bower install jquery-ujs-callback --save` to install the jquery-ujs package.
+Run `bower install jquery-ujs-callback --save` to install the jquery-ujs-callback package.
 
 Usage
 ------------
